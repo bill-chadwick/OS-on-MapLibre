@@ -8,5 +8,6 @@ warp_os_example.htm uses warped_os_maplibre.js to reproject EPSG27700 tiles to E
 
 warp_os_3d_example.htm drapes OS 50K mapping over 3d terrain from https://mapterhorn.com/
 
+There is a slightly more elaborate live 3D example here https://wtp2.appspot.com/OS_3D.htm
 
 Get your OS Maps API keys from here https://osdatahub.os.uk/
